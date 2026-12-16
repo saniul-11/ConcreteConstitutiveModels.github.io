@@ -1,0 +1,177 @@
+Abdel-Kader, Mohamed. 2019. “Modified Settings of Concrete Parameters in RHT Model for Predicting the Response of Concrete Panels to Impact.” International Journal of Impact Engineering 132 (October): 103312. https://doi.org/10.1016/j.ijimpeng.2019.06.001.
+
+Alfarah, B., F. López-Almansa, and S. Oller. 2017. “New Methodology for Calculating Damage Variables Evolution in Plastic Damage Model for RC Structures.” Engineering Structures 132 (February): 70–86. https://doi.org/10.1016/j.engstruct.2016.11.022.
+
+Bažant, Zdeněk P., Ferhun C. Caner, Ignacio Carol, Mark D. Adley, and Stephen A. Akers. 2000. “Microplane Model M4 for Concrete. I: Formulation with Work-Conjugate Deviatoric Stress.” Journal of Engineering Mechanics 126 (9): 944–53. https://doi.org/10.1061/(ASCE)0733-9399(2000)126:9(944).
+
+Caner, Ferhun C., and Zdeněk P. Bažant. 2013a. “Microplane Model M7 for Plain Concrete. I: Formulation.” Journal of Engineering Mechanics 139 (12): 1714–23. https://doi.org/10.1061/(ASCE)EM.1943-7889.0000570.
+
+Caner, Ferhun C., and Zdeněk P. Bažant. 2013b. “Microplane Model M7 for Plain Concrete. II: Calibration and Verification.” Journal of Engineering Mechanics 139 (12): 1724–35. https://doi.org/10.1061/(ASCE)EM.1943-7889.0000571.
+
+Caner, Ferhun C., Zdeněk P. Bažant, and Roman Wendner. 2013. “Microplane Model M7f for Fiber Reinforced Concrete.” Engineering Fracture Mechanics 105 (June): 41–57. https://doi.org/10.1016/j.engfracmech.2013.03.029.
+
+Chang, Y. F., Y. H. Chen, M. S. Sheu, and G. C. Yao. 2006. “Residual Stress–Strain Relationship for Concrete after Exposure to High Temperatures.” Cement and Concrete Research 36 (10): 1999–2005. https://doi.org/10.1016/j.cemconres.2006.05.029.
+
+Chen, Li, Qin Fang, Xiquan Jiang, Zheng Ruan, and Jian Hong. 2015. “Combined Effects of High Temperature and High Strain Rate on Normal Weight Concrete.” International Journal of Impact Engineering 86 (December): 40–56. https://doi.org/10.1016/j.ijimpeng.2015.07.002.
+
+Chen, Li, Puchu Xie, Bin Feng, Jian Hong, and Qin Fang. 2023. “A Modified K&C Model for Concrete Subjected to Coupled Effect of High Temperature and High Strain Rate.” International Journal of Impact Engineering 181 (November): 104760. https://doi.org/10.1016/j.ijimpeng.2023.104760.
+
+Chi, Kaiyi, Jun Li, Ruizhe Shao, Longyang Chen, Shenchun Xu, and Chengqing Wu. 2024. “Experimental Study on Impact Behaviour of Normal Strength Mortar at Cryogenic Temperatures and after Freeze-Thaw Cycles.” Construction and Building Materials 440 (August): 137497. https://doi.org/10.1016/j.conbuildmat.2024.137497.
+
+Cusatis, Gianluca, Andrea Mencarelli, Daniele Pelessone, and James Baylot. 2011. “Lattice Discrete Particle Model (LDPM) for Failure Behavior of Concrete. II: Calibration and Validation.” Cement and Concrete Composites 33 (9): 891–905. https://doi.org/10.1016/j.cemconcomp.2011.02.010.
+
+DiMaggio, Frank L., and Ivan S. Sandler. 1971. “Material Model for Granular Soils.” Journal of the Engineering Mechanics Division 97 (3): 935–50. https://doi.org/10.1061/JMCEA3.0001427.
+
+Drucker, D. C., and W. Prager. 1952. “Soil Mechanics and Plastic Analysis or Limit Design.” Quarterly of Applied Mathematics 10 (2): 157–65. https://doi.org/10.1090/qam/48291.
+
+Fagerlund, G. 1977. “The Critical Degree of Saturation Method of Assessing the Freeze/Thaw Resistance of Concrete.” Matériaux et Construction 10 (4): 217–29. https://doi.org/10.1007/BF02478693.
+
+Gao, Ping, Qinglong You, Jinbo Xie, Xi Du, Yungui Pan, Bo Lu, and Lixin Chang. 2026. “A Unified Temperature-Dependent Elastoplastic Damage Framework for Concrete from Sub-Zero to Elevated Temperatures.” Materials 19 (15): 3289. https://doi.org/10.3390/ma19153289.
+
+Grady, D. E., and M. E. Kipp. 1980. “Continuum Modelling of Explosive Fracture in Oil Shale.” International Journal of Rock Mechanics and Mining Sciences & Geomechanics Abstracts 17 (3): 147–57. https://doi.org/10.1016/0148-9062(80)91361-3.
+
+Grassl, Peter, and Milan Jirásek. 2006. “Damage-Plastic Model for Concrete Failure.” International Journal of Solids and Structures 43 (22): 7166–96. https://doi.org/10.1016/j.ijsolstr.2006.06.032.
+
+Grassl, Peter, Ulrika Nystrom, Rasmus Rempling, and Kent Gylltoft. 2011. “A Damage-Plasticity Model for the Dynamic Failure of Concrete.” arXiv:1103.1288. Preprint, arXiv, March 8. https://doi.org/10.48550/arXiv.1103.1288.
+
+Grassl, Peter, and Chris Pearce. 2010. “Mesoscale Approach to Modeling Concrete Subjected to Thermomechanical Loading.” Journal of Engineering Mechanics 136 (3): 322–28. https://doi.org/10.1061/(ASCE)0733-9399(2010)136:3(322).
+
+Guo, Zhenhai, and Xudong Shi. 2011. “Chapter 2 - Deformation of Concrete at Elevated Temperature.” In Experiment and Calculation of Reinforced Concrete at Elevated Temperatures. Butterworth-Heinemann. https://doi.org/10.1016/B978-0-12-386962-3.10002-6.
+
+He, Zhen-jun, and Yu-pu Song. 2010. “Triaxial Strength and Failure Criterion of Plain High-Strength and High-Performance Concrete before and after High Temperatures.” Cement and Concrete Research 40 (1): 171–78. https://doi.org/10.1016/j.cemconres.2009.08.024.
+
+Hognestad, E. 1951. “A STUDY OF COMBINED BENDING AND AXIAL LOAD IN REINFORCED CONCRETE MEMBERS; A REPORT OF AN INVESTIGATION CONDUCTED BY THE ENGINEERING EXPERIMENT STATION, UNIVERSITY OF ILLINOIS, UNDER AUSPICES OF THE ENGINEERING FOUNDATION, THROUGH THE REINFORCED CONCRETE RESEARCH COUNCIL.” https://www.semanticscholar.org/paper/A-STUDY-OF-COMBINED-BENDING-AND-AXIAL-LOAD-IN-A-OF-Hognestad/40973e118c9985ea5036c7b2e817efb79d6b7d74.
+
+Holmquist, T. J., G. R. Johnson, and W. H. Cook. 1993. “A Computational Constitutive Model for Concrete Subjected to Large Strains, High Strain Rates and High Pressures.” 591–600. https://www.tib.eu/en/search/id/BLCP:CN008959584/A-Computational-Constitutive-Model-for-Concrete.
+
+Hong, Jian, Qin Fang, Li Chen, and Xiangzhen Kong. 2017. “Numerical Predictions of Concrete Slabs under Contact Explosion by Modified K&C Material Model.” Construction and Building Materials 155 (November): 1013–24. https://doi.org/10.1016/j.conbuildmat.2017.08.060.
+
+Hsieh, S. S., E. C. Ting, and W. F. Chen. 1982. “A Plastic-Fracture Model for Concrete.” International Journal of Solids and Structures 18 (3): 181–97. https://doi.org/10.1016/0020-7683(82)90001-4.
+
+Huang, Fenglei, Haijun Wu, Qiankun Jin, and Qingming Zhang. 2005. “A Numerical Simulation on the Perforation of Reinforced Concrete Targets.” International Journal of Impact Engineering, Fifth International Symposium on Impact Engineering, vol. 32 (1): 173–87. https://doi.org/10.1016/j.ijimpeng.2005.05.009.
+
+Jankowiak, T., and T. Łodygowski. 2005. “Identification of Parameters of Concrete Damage Plasticity Constitutive Model.” Foundations of Civil and Environmental Engineering. https://www.semanticscholar.org/paper/Identification-of-parameters-of-concrete-damage-Jankowiak-%C5%81odygowski/00b121eb8594934a66932508267099018af22e13.
+
+Jiang, Hua, and Jidong Zhao. 2015. “Calibration of the Continuous Surface Cap Model for Concrete.” Finite Elements in Analysis and Design 97 (May): 1–19. https://doi.org/10.1016/j.finel.2014.12.002.
+
+Johnson, Gordon, Timothy Holmquist, and Charles Gerlach. 2018. “Strain-Rate Effects Associated with the HJC Concrete Model.” EPJ Web of Conferences 183: 01008. https://doi.org/10.1051/epjconf/201818301008.
+
+Kent, Dudley Charles, and Robert Park. 1971. “Flexural Members with Confined Concrete.” Journal of the Structural Division 97 (7): 1969–90. https://doi.org/10.1061/JSDEAG.0002957.
+
+Kipp, M. E., D. E. Grady, and E. P. Chen. 1980. “Strain-Rate Dependent Fracture Initiation.” International Journal of Fracture 16 (5): 471–78. https://doi.org/10.1007/BF00016585.
+
+Kirane, Kedar, Yewang Su, and Zdeněk P. Bažant. 2015. “Strain-Rate-Dependent Microplane Model for High-Rate Comminution of Concrete under Impact Based on Kinetic Energy Release Theory.” Proceedings of the Royal Society A: Mathematical, Physical and Engineering Sciences 471 (2182): 20150535. https://doi.org/10.1098/rspa.2015.0535.
+
+Kogbara, Reginald B., Srinath R. Iyengar, Zachary C. Grasley, Eyad A. Masad, and Dan G. Zollinger. 2013. “A Review of Concrete Properties at Cryogenic Temperatures: Towards Direct LNG Containment.” Construction and Building Materials 47 (October): 760–70. https://doi.org/10.1016/j.conbuildmat.2013.04.025.
+
+Kong, Xiangzhen, Qin Fang, Li Chen, and Hao Wu. 2018. “A New Material Model for Concrete Subjected to Intense Dynamic Loadings.” International Journal of Impact Engineering 120 (October): 60–78. https://doi.org/10.1016/j.ijimpeng.2018.05.006.
+
+Kong, Xiangzhen, Qin Fang, Q. M. Li, Hao Wu, and John E. Crawford. 2017. “Modified K&C Model for Cratering and Scabbing of Concrete Slabs under Projectile Impact.” International Journal of Impact Engineering, In Honour of the Editor-in-Chief, Professor Magnus Langseth, on his 65th Birthday, vol. 108 (October): 217–28. https://doi.org/10.1016/j.ijimpeng.2017.02.016.
+
+Kong, Xiangzhen, Qin Fang, Hao Wu, and Yong Peng. 2016. “Numerical Predictions of Cratering and Scabbing in Concrete Slabs Subjected to Projectile Impact Using a Modified Version of HJC Material Model.” International Journal of Impact Engineering 95 (September): 61–71. https://doi.org/10.1016/j.ijimpeng.2016.04.014.
+
+Le, Quang X., José L. Torero, and Vinh T. N. Dao. 2021. “Stress–Strain–Temperature Relationship for Concrete.” Fire Safety Journal, Fire Safety Science: Proceedings of the 13th International Symposium, vol. 120 (March): 103126. https://doi.org/10.1016/j.firesaf.2020.103126.
+
+Lee, Jeeho, and Gregory L. Fenves. 1998. “Plastic-Damage Model for Cyclic Loading of Concrete Structures.” Journal of Engineering Mechanics 124 (8): 892–900. https://doi.org/10.1061/(ASCE)0733-9399(1998)124:8(892).
+
+Li, Jianxing, Yize Liu, Peiyu Li, Haifu Wang, and Pengwan Chen. 2024. “Study on the Suitability of Concrete Constitutive Models for Perforation Simulation.” Materials 17 (22): 5562. https://doi.org/10.3390/ma17225562.
+
+Li, Liang, Hongwei Wang, Jun Wu, and Wenhua Jiang. 2021. “A Thermomechanical Coupling Constitutive Model of Concrete Including Elastoplastic Damage.” Applied Sciences 11 (2): 604. https://doi.org/10.3390/app11020604.
+
+Li, Yan, Yue Zhai, Wenbiao Liang, Yubai Li, Qi Dong, and Fandong Meng. 2020. “Dynamic Mechanical Properties and Visco-Elastic Damage Constitutive Model of Freeze–Thawed Concrete.” Materials 13 (18): 4056. https://doi.org/10.3390/ma13184056.
+
+Liang, Wenbiao, Siyi Wang, Xiao Lv, and Yan Li. 2025. “Dynamic Mechanical Properties and Damage Constitutive Model of Frozen–Thawed Basalt Fiber-Reinforced Concrete Under Wide Strain Rate Range.” Materials 18 (14): 3337. https://doi.org/10.3390/ma18143337.
+
+Liu, Kai, Chengqing Wu, Xibing Li, Qiyue Li, Jianguang Fang, and Jian Liu. 2020. “A Modified HJC Model for Improved Dynamic Response of Brittle Materials under Blasting Loads.” Computers and Geotechnics 123 (July): 103584. https://doi.org/10.1016/j.compgeo.2020.103584.
+
+Lubliner, J., J. Oliver, S. Oller, and E. Oñate. 1989. “A Plastic-Damage Model for Concrete.” International Journal of Solids and Structures 25 (3): 299–326. https://doi.org/10.1016/0020-7683(89)90050-4.
+
+Luccioni, B. M., M. I. Figueroa, and R. F. Danesi. 2003. “Thermo-Mechanic Model for Concrete Exposed to Elevated Temperatures.” Engineering Structures 25 (6): 729–42. https://doi.org/10.1016/S0141-0296(02)00209-2.
+
+Maazoun, A., S. Matthys, B. Belkassem, R. Mourão, and J. Vantomme. 2017. Numerical Prediction of the Dynamic Response of Reinforced Concrete Hollow Core Slabs under Blast Loading.
+
+Magallanes, Joseph M., Youcai Wu, L. Javier Malvar, and John E. Crawford. 2010. Recent Improvements to Release III of the K&C Concrete Model. https://lsdyna.ansys.com/wp-content/uploads/attachments/Simulation-1-4.pdf.
+
+Malvar, L. Javier, John E. Crawford, James W. Wesevich, and Don Simons. 1997. “A Plasticity Concrete Material Model for DYNA3D.” International Journal of Impact Engineering 19 (9): 847–73. https://doi.org/10.1016/S0734-743X(97)00023-7.
+
+Mander, J. B., M. J. N. Priestley, and R. Park. 1988a. “Observed Stress‐Strain Behavior of Confined Concrete.” Journal of Structural Engineering 114 (8): 1827–49. https://doi.org/10.1061/(ASCE)0733-9445(1988)114:8(1827).
+
+Mander, J. B., M. J. N. Priestley, and R. Park. 1988b. “Theoretical Stress‐Strain Model for Confined Concrete.” Journal of Structural Engineering 114 (8): 1804–26. https://doi.org/10.1061/(ASCE)0733-9445(1988)114:8(1804).
+
+Mazars, J., and G. Pijaudier‐Cabot. 1989. “Continuum Damage Theory—Application to Concrete.” Journal of Engineering Mechanics 115 (2): 345–65. https://doi.org/10.1061/(ASCE)0733-9399(1989)115:2(345).
+
+Mazars, J., and G. Pijaudier-Cabot. 1996. “From Damage to Fracture Mechanics and Conversely: A Combined Approach.” International Journal of Solids and Structures 33 (20): 3327–42. https://doi.org/10.1016/0020-7683(96)00015-7.
+
+Mazzucco, Gianluca, Beatrice Pomaro, Valentina A. Salomoni, and Carmelo E. Majorana. 2019. “Apex Control within an Elasto-Plastic Constitutive Model for Confined Concretes.” Mathematics and Computers in Simulation 162 (August): 221–32. https://doi.org/10.1016/j.matcom.2018.12.017.
+
+Menétrey, Philippe, and K. J. Willam. 1995. “Triaxial Failure Criterion for Concrete and Its Generalization.” ACI Structural Journal 92 (3): 311–18. https://doi.org/10.14359/1132.
+
+Miao, Haibin, Chao Guo, Zhengran Lu, and Zhihua Chen. 2022. “3D Mesoscale Analysis of Concrete Containing Defect Damages during Different Freeze-Thaw Cycles.” Construction and Building Materials 358 (December): 129449. https://doi.org/10.1016/j.conbuildmat.2022.129449.
+
+Murray, Yvonne D., Akram Y. Abu-Odeh, and Roger P. Bligh. 2007. “Evaluation of LS-DYNA Concrete Material Model 159.” May 1. https://rosap.ntl.bts.gov.
+
+Novozhilov, Yury Vladislavovich, Andrey Nikolaevich Dmitriev, and Dmitry Sergeevich Mikhaluk. 2022. “Precise Calibration of the Continuous Surface Cap Model for Concrete Simulation.” Buildings 12 (5): 636. https://doi.org/10.3390/buildings12050636.
+
+Ottosen, Niels Saabye. 1977. “A Failure Criterion for Concrete.” Journal of the Engineering Mechanics Division 103 (4): 527–35. https://doi.org/10.1061/JMCEA3.0002248.
+
+Park, Honggun, and Jae-Yo Kim. 2005. “Plasticity Model Using Multiple Failure Criteria for Concrete in Compression.” International Journal of Solids and Structures 42 (8): 2303–22. https://doi.org/10.1016/j.ijsolstr.2004.09.029.
+
+Penttala, Vesa. 2006. “Surface and Internal Deterioration of Concrete Due to Saline and Non-Saline Freeze–Thaw Loads.” Cement and Concrete Research 36 (5): 921–28. https://doi.org/10.1016/j.cemconres.2005.10.007.
+
+Pijaudier‐Cabot, Gilles, and Zdeněk P. Bažant. 1987. “Nonlocal Damage Theory.” Journal of Engineering Mechanics 113 (10): 1512–33. https://doi.org/10.1061/(ASCE)0733-9399(1987)113:10(1512).
+
+Popovics, Sandor. 1973. “A Numerical Approach to the Complete Stress-Strain Curve of Concrete.” Cement and Concrete Research 3 (5): 583–99. https://doi.org/10.1016/0008-8846(73)90096-3.
+
+Rabczuk, T., and J. Eibl. 2003. “Simulation of High Velocity Concrete Fragmentation Using SPH/MLSPH.” International Journal for Numerical Methods in Engineering 56 (10): 1421–44. https://doi.org/10.1002/nme.617.
+
+Riedel, W., K. Thoma, S. Hiermaier, and E. Schmolinske. 1999. “Penetration of Reinforced Concrete by BETA-B-500: Numerical Analysis Using a New Macroscopic Concrete Model for Hydrocodes.” 9th International Symposium on Interaction of the Effects of Munitions with Structures.
+
+Riedel, Werner. 2009. “10 Years RHT: A Review of Concrete Modelling and Hydrocode Applications.” In Predictive Modeling of Dynamic Processes: A Tribute to Professor Klaus Thoma, edited by Stefan Hiermaier. Springer US. https://doi.org/10.1007/978-1-4419-0727-1_9.
+
+Rostásy, F. S., U. Schneider, and G. Wiedemann. 1979. “Behaviour of Mortar and Concrete at Extremely Low Temperatures.” Cement and Concrete Research 9 (3): 365–76. https://doi.org/10.1016/0008-8846(79)90129-7.
+
+Ruan, Zheng, Li Chen, and Qin Fang. 2015. “Numerical Investigation into Dynamic Responses of RC Columns Subjected for Fire and Blast.” Journal of Loss Prevention in the Process Industries 34 (March): 10–21. https://doi.org/10.1016/j.jlp.2015.01.009.
+
+Saatcioglu, Murat, and Salim R. Razvi. 1992. “Strength and Ductility of Confined Concrete.” Journal of Structural Engineering 118 (6): 1590–607. https://doi.org/10.1061/(ASCE)0733-9445(1992)118:6(1590).
+
+Saini, Dikshant, and Behrouz Shafei. 2019. “Concrete Constitutive Models for Low Velocity Impact Simulations.” International Journal of Impact Engineering 132 (October): 103329. https://doi.org/10.1016/j.ijimpeng.2019.103329.
+
+Samadzad, Amirmohammad, Matthew Whelan, Seth Cathey, Nicole Braxtan, and Shenen Chen. 2025. “Investigation of Concrete Constitutive Models for Predicting the Response, Damage, and Residual Capacity of Reinforced Concrete Beams Subject to Low Velocity Impact.” International Journal of Impact Engineering 202 (August): 105310. https://doi.org/10.1016/j.ijimpeng.2025.105310.
+
+Samani, Ali Khajeh, and Mario M. Attard. 2012. “A Stress–Strain Model for Uniaxial and Confined Concrete under Compression.” Engineering Structures 41 (August): 335–49. https://doi.org/10.1016/j.engstruct.2012.03.027.
+
+Sandler, I. S., and D. Rubin. 1979. “An Algorithm and a Modular Subroutine for the CAP Model.” International Journal for Numerical and Analytical Methods in Geomechanics 3 (2): 173–86. https://doi.org/10.1002/nag.1610030206.
+
+Schwer, Len. 2010. An Introduction to the Winfrith Concrete Model. April, 1–28.
+
+Scott, B. D., R. Park, and M. J. N. Priestley. 1982. Stress-Strain Behavior of Concrete Confined by Overlapping Hoops at Low and High Strain Rates. 79 (1): 13–27. https://doi.org/10.14359/10875.
+
+Shang, H. S., and Y. P. Song. 2006. “Experimental Study of Strength and Deformation of Plain Concrete under Biaxial Compression after Freezing and Thawing Cycles.” Cement and Concrete Research 36 (10): 1857–64. https://doi.org/10.1016/j.cemconres.2006.05.018.
+
+Tao, Y., and J. F. Chen. 2015. “Concrete Damage Plasticity Model for Modeling FRP-to-Concrete Bond Behavior.” Journal of Composites for Construction 19 (1): 04014026. https://doi.org/10.1061/(ASCE)CC.1943-5614.0000482.
+
+Taylor, Lee M., Er-Ping Chen, and Joel S. Kuszmaul. 1986. “Microcrack-Induced Damage Accumulation in Brittle Rock under Dynamic Loading.” Computer Methods in Applied Mechanics and Engineering 55 (3): 301–20. https://doi.org/10.1016/0045-7825(86)90057-5.
+
+Tu, Zhenguo, and Yong Lu. 2009. “Evaluation of Typical Concrete Material Models Used in Hydrocodes for High Dynamic Response Simulations.” International Journal of Impact Engineering 36 (1): 132–46. https://doi.org/10.1016/j.ijimpeng.2007.12.010.
+
+Tu, Zhenguo, and Yong Lu. 2010. “Modifications of RHT Material Model for Improved Numerical Simulation of Dynamic Response of Concrete.” International Journal of Impact Engineering 37 (10): 1072–82. https://doi.org/10.1016/j.ijimpeng.2010.04.004.
+
+Wang, Li-Lih. 2003. “Stress Wave Propagation for Nonlinear Viscoelastic Polymeric Materials at High Strain Rates.” The Chinese Journal of Mechanics. Series A 19 (1): 177–83. https://doi.org/10.1017/S1727719100004184.
+
+Wang, Zhi-liang, Yong-chi Li, R. F. Shen, and J. G. Wang. 2007. “Numerical Study on Craters and Penetration of Concrete Slab by Ogive-Nose Steel Projectile.” Computers and Geotechnics 34 (1): 1–9. https://doi.org/10.1016/j.compgeo.2006.09.001.
+
+Weibull, Waloddi. 1951. “A Statistical Distribution Function of Wide Applicability.” Journal of Applied Mechanics 18 (3): 293–97. https://doi.org/10.1115/1.4010337.
+
+Willam, K. J., and E. P. Warnke. 1974. “Constitutive Model for the Triaxial Behaviour of Concrete.” IABSE Reports of the Working Commissions = Rapports Des Commissions de Travail AIPC = IVBH Berichte Der Arbeitskommissionen 19. https://doi.org/10.5169/seals-17526.
+
+Wosatko, Adam, Michał Szczecina, and Andrzej Winnicki. 2020. “Selected Concrete Models Studied Using Willam’s Test.” Materials 13 (21): 4756. https://doi.org/10.3390/ma13214756.
+
+Wu, Youcai, J. Crawford, S. Lan, and J. Magallanes. 2014. “Validation Studies for Concrete Constitutive Models with Blast Test Data.” https://www.semanticscholar.org/paper/Validation-Studies-for-Concrete-Constitutive-Models-Wu-Crawford/e52e31fe9df1df865602d4d32cd58806d162edd8#related-papers.
+
+Wu, Youcai, and John E. Crawford. 2015. “Numerical Modeling of Concrete Using a Partially Associative Plasticity Model.” Journal of Engineering Mechanics 141 (12): 04015051. https://doi.org/10.1061/(ASCE)EM.1943-7889.0000952.
+
+Youssef, M. A., and M. Moftah. 2007. “General Stress–Strain Relationship for Concrete at Elevated Temperatures.” Engineering Structures 29 (10): 2618–34. https://doi.org/10.1016/j.engstruct.2007.01.002.
+
+Yu, Xiao, Li Chen, Qin Fang, Zheng Ruan, Jian Hong, and Hengbo Xiang. 2017. “A Concrete Constitutive Model Considering Coupled Effects of High Temperature and High Strain Rate.” International Journal of Impact Engineering 101 (March): 66–77. https://doi.org/10.1016/j.ijimpeng.2016.11.009.
+
+Zhai, Chaochen, Li Chen, Hengbo Xiang, and Qin Fang. 2016. “Experimental and Numerical Investigation into RC Beams Subjected to Blast after Exposure to Fire.” International Journal of Impact Engineering 97 (November): 29–45. https://doi.org/10.1016/j.ijimpeng.2016.06.004.
